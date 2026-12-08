@@ -40,3 +40,7 @@ TO THE EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY CLAIM, DAMAGES,
 ## 7. End of the license
 
 This license ends automatically if you do not obey its conditions. You must then stop the use of the Software and delete your copies.
+
+## 8. Typeface
+
+The "DEAD HAND" logo uses letter shapes of the typeface USSR STENCIL by Anastasia Mihaleva and Jovanny Lemonad. The authors published this typeface under the SIL Open Font License 1.1.
