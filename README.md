@@ -360,7 +360,7 @@ On a mouse, move the pointer less than 4 pixels while you hold. If you move the 
 
 | Control | Turn | Push | Hold | Hold and turn | LED ring |
 |---|---|---|---|---|---|
-| GAIN | Sets the gain (0 to 10). | Switches BRIGHT on or off. | Shows DRIVE. Hold for 0.5 s and release to switch the power amp saturation on or off. | Sets DRIVE (0 to 10, steps of 0.5). | Cyan. Amber when BRIGHT is on. The amber marker shows DRIVE. |
+| GAIN | Sets the gain (0 to 10). | Switches BRIGHT on or off. | Shows DRIVE. Hold for 0.5 s and release to switch the power amp saturation on or off. | Sets DRIVE (0 to 10, steps of 0.5). | Cyan. Amber when BRIGHT is on. The amber marker shows DRIVE when the saturation is on. |
 | BASS | Sets the bass (0 to 10). | Switches TIGHT on or off. | Shows DEPTH. | Sets DEPTH (0 to 10, steps of 0.5). | Cyan. Red when TIGHT is on. The amber marker shows DEPTH. |
 | MID | Sets the middle (0 to 10). | Switches MID SHIFT on or off. | No function. | No function. | Cyan. Magenta when MID SHIFT is on. No marker. |
 | TREBLE | Sets the treble (0 to 10). | Switches TREBLE SHIFT on or off. | Shows PRESENCE. | Sets PRESENCE (0 to 10, steps of 0.5). | Cyan. Green when TREBLE SHIFT is on. The amber marker shows PRESENCE. |
@@ -427,7 +427,7 @@ You can also use the encoders (see section 7). The footswitch function POWER AMP
 
 ### 8.3 Drive marker
 
-The marker on the GAIN LED ring shows the DRIVE value. The marker is on when the saturation is on and when it is off.
+The marker on the GAIN LED ring shows the DRIVE value. The marker is on only when the saturation is on. When the saturation is off, the marker is off. During a hold of the GAIN encoder, the LED ring always shows DRIVE.
 
 ### 8.4 Level and CPU
 
@@ -510,6 +510,16 @@ To switch an effect on or off, use one of these methods:
 
 To change the parameters, hold NAV on a tile, or select the effect in the EFFECTS menu. Each page has the rows ENABLED and the parameters. Select Edit... in the strip to use sliders.
 
+The Edit... window opens on the effect that you switched on last. If that effect is off, the window opens on the first effect that is on.
+
+To type a value in the Edit... window, do these steps:
+
+1. Double-click the slider or the value at its right.
+2. Type the number.
+3. Push the Return key. The Esc key cancels the entry.
+
+The application keeps the value in the range of the parameter.
+
 ### 10.2 COMPRESSOR
 
 | Parameter | Range | Default |
@@ -565,7 +575,7 @@ The WIDE mode makes a wide stereo image. With RATE 0, the sound is a fixed stere
 | PING-PONG | OFF, ON | OFF |
 | DECAY | 0 to 100 % | 29 % |
 
-TIME has steps of 1 ms below 50 ms. Above 50 ms the steps are 10 ms. The row DECAY is active only when PING-PONG is on. With PING-PONG on, the left echo comes at TIME. The right echo comes at 2 times TIME and has a lower level. DECAY sets the level of the right echo.
+TIME has a logarithmic scale. Each step is 4 % of the value, and not less than 1 ms. Thus the steps are 1 ms at short times and larger at long times. The row DECAY is active only when PING-PONG is on. With PING-PONG on, the left echo comes at TIME. The right echo comes at 2 times TIME and has a lower level. DECAY sets the level of the right echo.
 
 A change of TIME gives a short pitch glide. It makes no noise.
 
