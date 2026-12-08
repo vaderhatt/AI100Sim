@@ -2,6 +2,8 @@
 
 **Support the project:** AI100Sim is free. If you like it, you can make a donation: [paypal.me/IvanVetrohonov](https://paypal.me/IvanVetrohonov). A donation is voluntary. It buys no product and no service.
 
+**License:** freeware. You may use and share the application free of charge if you name the author. You must not sell or change it. See [LICENSE.md](LICENSE.md).
+
 # AI100Sim User's Manual
 
 AI100Sim is a real-time simulator of the AI100 guitar tube preamplifier. This manual uses Simplified Technical English.
