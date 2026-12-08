@@ -1,8 +1,8 @@
-# AI100Sim Freeware License
+# Dead Hand Sim Freeware License
 
 Copyright (c) 2026 Ivan Vetrohonov. All rights reserved.
 
-"Software" means the AI100Sim application in binary form and its User's Manual.
+"Software" means the Dead Hand Sim application in binary form and its User's Manual.
 
 ## 1. What you may do
 
@@ -11,7 +11,7 @@ Copyright (c) 2026 Ivan Vetrohonov. All rights reserved.
   - the copy is complete and not changed;
   - the copy includes this license;
   - you give the copy free of charge;
-  - you name the author, Ivan Vetrohonov, and give a link to the original source: https://github.com/vaderhatt/AI100Sim
+  - you name the author, Ivan Vetrohonov, and give a link to the original source: https://github.com/vaderhatt/DeadHandSim
 
 ## 2. What you must not do
 
@@ -23,7 +23,7 @@ Copyright (c) 2026 Ivan Vetrohonov. All rights reserved.
 
 ## 3. Ownership
 
-The Software is licensed, not sold. The author keeps all rights that this license does not give to you. This license gives you no right to the name "AI100", to the design of the AI100 preamplifier, or to its circuit.
+The Software is licensed, not sold. The author keeps all rights that this license does not give to you. This license gives you no right to the name "Dead Hand", to the design of the Dead Hand preamplifier, or to its circuit.
 
 ## 4. Music that you make
 

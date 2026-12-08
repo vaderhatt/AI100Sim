@@ -1,20 +1,20 @@
-**Download:** [AI100Sim-0.9.0-macos-arm64.zip](https://github.com/vaderhatt/AI100Sim/releases/latest/download/AI100Sim-0.9.0-macos-arm64.zip) (Mac with Apple silicon, macOS 27 or later).
+**Download:** [DeadHandSim-0.9.0-macos-arm64.zip](https://github.com/vaderhatt/DeadHandSim/releases/latest/download/DeadHandSim-0.9.0-macos-arm64.zip) (Mac with Apple silicon, macOS 27 or later).
 
-**Support the project:** AI100Sim is free. If you like it, you can make a donation: [paypal.me/IvanVetrohonov](https://paypal.me/IvanVetrohonov). A donation is voluntary. It buys no product and no service.
+**Support the project:** Dead Hand Sim is free. If you like it, you can make a donation: [paypal.me/IvanVetrohonov](https://paypal.me/IvanVetrohonov). A donation is voluntary. It buys no product and no service.
 
 **License:** freeware. You may use and share the application free of charge if you name the author. You must not sell or change it. See [LICENSE.md](LICENSE.md).
 
-# AI100Sim User's Manual
+# Dead Hand Sim User's Manual
 
-AI100Sim is a real-time simulator of the AI100 guitar tube preamplifier. This manual uses Simplified Technical English.
+Dead Hand Sim is a real-time simulator of the Dead Hand guitar tube preamplifier. This manual uses Simplified Technical English.
 
-Created by Ivan Vetrohonov. The AI100 preamplifier and the AI100Sim application are not for sale.
+Created by Ivan Vetrohonov. The Dead Hand preamplifier and the Dead Hand Sim application are not for sale.
 
 ## 1 Introduction and safety
 
-### 1.1 What AI100Sim does
+### 1.1 What Dead Hand Sim does
 
-AI100Sim runs on a Mac. It receives the signal of an electric guitar and makes the sound of the AI100 preamplifier. It sends the sound to headphones or to monitor speakers.
+Dead Hand Sim runs on a Mac. It receives the signal of an electric guitar and makes the sound of the Dead Hand preamplifier. It sends the sound to headphones or to monitor speakers.
 
 The window shows a drawn front panel. The panel has a display, five tone encoders, one NAV encoder, and four buttons. Below the panel is a strip of window controls.
 
@@ -48,7 +48,7 @@ Each term has one meaning in this manual.
 
 | Term | Meaning |
 |---|---|
-| Application | The AI100Sim program. |
+| Application | The Dead Hand Sim program. |
 | Panel | The drawn front panel at the top of the window. |
 | Display | The drawn screen on the panel. It shows the home screen, the menus, and the tuner. |
 | Encoder | A round control. You turn it, push it, or hold it. |
@@ -85,19 +85,19 @@ The application is not notarized. macOS shows a warning at the first start. Do t
 
 ### 3.1 Install the application
 
-1. Download the file `AI100Sim-0.9.0-macos-arm64.zip`.
-2. Open the file. macOS makes the AI100Sim application from the file.
-3. Move the AI100Sim application to the Applications folder.
+1. Download the file `DeadHandSim-0.9.0-macos-arm64.zip`.
+2. Open the file. macOS makes the Dead Hand Sim application from the file.
+3. Move the Dead Hand Sim application to the Applications folder.
 
 ### 3.2 First start
 
-1. Open the AI100Sim application in the Applications folder.
+1. Open the Dead Hand Sim application in the Applications folder.
 2. Read the macOS warning. The warning says that macOS cannot verify the application.
 3. Close the warning.
 4. Open System Settings.
 5. Select Privacy & Security.
 6. Scroll down to the Security section.
-7. Find the message about AI100Sim.
+7. Find the message about Dead Hand Sim.
 8. Select "Open Anyway".
 9. If macOS asks for authentication, do the authentication.
 10. Select Open in the next window.
@@ -108,7 +108,7 @@ NOTE: macOS uses the word "microphone" for all audio inputs. The application doe
 If you do not select Allow, the application runs with no input. The strip shows the message "Microphone access denied". To correct this, do these steps:
 
 1. Select Open Microphone Settings... in the strip.
-2. Turn on the switch for AI100Sim.
+2. Turn on the switch for Dead Hand Sim.
 3. Select Retry audio in the strip.
 
 ### 3.3 Connect the equipment
@@ -196,7 +196,7 @@ The quick effects row shows 6 tiles: CMP, GATE, CHO, FLG, DLY, and REV. Turn NAV
 
 ### 4.6 The Settings window
 
-Select Settings... in the AI100Sim menu, or push Cmd and the comma key. The Settings window has these items:
+Select Settings... in the Dead Hand Sim menu, or push Cmd and the comma key. The Settings window has these items:
 
 | Item | Range | Default |
 |---|---|---|
@@ -471,7 +471,7 @@ Hold the VOLUME encoder for 0.5 s, or push the key C, to switch the cabinet on o
 
 ### 9.3 Your own impulse response files
 
-1. Put the file in the IR folder. The folder is in `~/Library/Application Support/AI100Sim/IR/`.
+1. Put the file in the IR folder. The folder is in `~/Library/Application Support/DeadHandSim/IR/`.
 2. Select the file in the Cabinet IR list.
 
 You can also select Load... in the list, or drag a file onto the window. The application does not copy the file. It uses the file at its place.
@@ -738,7 +738,7 @@ The application has no MIDI function.
 | No sound. | MUTE is on. | Push the VOLUME encoder or the key M. |
 | No sound. | The output device is not correct. | Select the correct Output in the strip. |
 | No sound. | VOLUME or Out trim is too low. | Increase the VOLUME or the Out trim. |
-| No input signal. The In meter does not move. | macOS blocks the microphone access. | Select Open Microphone Settings.... Turn on the switch for AI100Sim. Select Retry audio. |
+| No input signal. The In meter does not move. | macOS blocks the microphone access. | Select Open Microphone Settings.... Turn on the switch for Dead Hand Sim. Select Retry audio. |
 | No input signal. | The input device or the channel is not correct. | Select the correct Input and Ch. |
 | The status line shows "Audio is not starting". | Another application uses the device, or the permission is not given. | Close the other application. Select Retry audio. |
 | The ADC CLIP lamp is on. | The input of the audio interface is too high. | Decrease the gain of the audio interface. |
