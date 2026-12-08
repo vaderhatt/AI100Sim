@@ -408,11 +408,11 @@ The power amplifier section is between the effects and the cabinet. It has two p
 |---|---|---|---|
 | SATURATION | Switches the output tube saturation on or off. | ON / OFF | OFF |
 | DRIVE | Sets the level into the output tubes. | 0 to 10 | 5 |
-| DEPTH | Increases the low-frequency resonance of the speaker. | 0 to 10 | 2 in Overdrive and Distortion. 1 in Clean and Crunch. |
+| DEPTH | Increases the low-frequency resonance of the speaker. | 0 to 10 | 4 in Overdrive and Distortion. 2 in Clean and Crunch. |
 | PRESENCE | Increases the high frequencies. | 0 to 10 | 5 |
 | TUBE | Selects the type of output tube. | 6L6GC, EL34 | 6L6GC |
 
-DEPTH of 10 gives an increase of 20 dB at the resonance of the cabinet. PRESENCE of 10 gives an increase of 11.9 dB at 5 kHz.
+DEPTH of 10 gives an increase of 10 dB at the resonance of the cabinet. PRESENCE of 10 gives an increase of 11.9 dB at 5 kHz.
 
 If DEPTH and PRESENCE are 0 and the saturation is off, the section does not change the sound.
 
