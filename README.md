@@ -1,10 +1,10 @@
 **Download:** [AI100Sim-0.9.0-macos-arm64.zip](https://github.com/vaderhatt/AI100Sim/releases/latest/download/AI100Sim-0.9.0-macos-arm64.zip) (Mac with Apple silicon, macOS 27 or later).
 
-This software is not for sale.
-
 # AI100Sim User's Manual
 
 AI100Sim is a real-time simulator of the AI100 guitar tube preamplifier. This manual uses Simplified Technical English.
+
+Created by Ivan Vetrohonov. The AI100 preamplifier and the AI100Sim application are not for sale.
 
 ## 1 Introduction and safety
 
@@ -774,3 +774,4 @@ The application has no MIDI function.
 | Preset name | 14 characters at the maximum |
 | Footswitch buttons | 1 to 6 |
 | Display timeout | 30 s |
+| Author | Ivan Vetrohonov |
