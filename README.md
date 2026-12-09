@@ -1,4 +1,4 @@
-**Download:** [DeadHandSim-0.9.2-macos-arm64.zip](https://github.com/vaderhatt/DeadHandSim/releases/latest/download/DeadHandSim-0.9.2-macos-arm64.zip) (Mac with Apple silicon, macOS 27 or later). The download contains the application and the plug-ins for Audio Unit and VST3 hosts.
+**Download:** [DeadHandSim-0.9.3-macos-arm64.zip](https://github.com/vaderhatt/DeadHandSim/releases/latest/download/DeadHandSim-0.9.3-macos-arm64.zip) (Mac with Apple silicon, macOS 27 or later). The download contains the application and the plug-ins for Audio Unit and VST3 hosts.
 
 **Support the project:** Dead Hand Sim is free. If you like it, you can make a donation: [paypal.me/IvanVetrohonov](https://paypal.me/IvanVetrohonov). A donation is voluntary. It buys no product and no service.
 
@@ -85,7 +85,7 @@ The application is not notarized. macOS shows a warning at the first start. Do t
 
 ### 3.1 Install the application
 
-1. Download the file `DeadHandSim-0.9.2-macos-arm64.zip`.
+1. Download the file `DeadHandSim-0.9.3-macos-arm64.zip`.
 2. Open the file. macOS makes a folder. The folder contains the Dead Hand Sim application, the two plug-ins, and the license.
 3. Move the Dead Hand Sim application to the Applications folder.
 
@@ -819,8 +819,8 @@ The plug-ins are not notarized. macOS puts a quarantine mark on downloaded files
 ### 16.4 Differences from the application
 
 - The host supplies the audio. The plug-in has no device selection and no buffer setting. The sample rate and the block size are those of the host.
-- The plug-in window shows the panel and a short strip: Guitar full scale, Calibrate, In trim, Out trim, the meters, the Cabinet IR controls, and the FX buttons.
-- The host saves the full state of the plug-in in the project. The plug-in does not change the presets of the application.
+- The plug-in window shows the panel and a short strip: Guitar full scale, Calibrate, Oversampling, In trim, Out trim, the meters, the Cabinet IR controls, and the FX buttons.
+- The host saves the full state of the plug-in in the project. This includes the Oversampling selection. The plug-in does not change the presets of the application.
 - A preset that you save from the display of the plug-in stays in that plug-in instance only.
 - The plug-in can read the presets of the application.
 - The input can be mono or stereo. The plug-in adds the two channels of a stereo input together. The output is stereo.
@@ -835,7 +835,7 @@ The host can automate these parameters: Gain, Bass, Mid, Treble, Volume, the cha
 
 ### 16.6 Latency
 
-The plug-in reports its latency to the host. The host uses this value to align the tracks. The strip shows the value. The latency is larger with oversampling and with power amplifier saturation ON. When you set saturation to ON or OFF, the host can stop the audio for a short time.
+The plug-in reports its latency to the host. The host uses this value to align the tracks. The strip shows the value. The latency is larger with oversampling and with power amplifier saturation ON. When you change the Oversampling or set saturation to ON or OFF, the host can stop the audio for a short time.
 
 ### 16.7 Input level in a host
 
