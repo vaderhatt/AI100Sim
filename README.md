@@ -1,4 +1,4 @@
-**Download:** [DeadHandSim-0.9.0-macos-arm64.zip](https://github.com/vaderhatt/DeadHandSim/releases/latest/download/DeadHandSim-0.9.0-macos-arm64.zip) (Mac with Apple silicon, macOS 27 or later).
+**Download:** [DeadHandSim-0.9.1-macos-arm64.zip](https://github.com/vaderhatt/DeadHandSim/releases/latest/download/DeadHandSim-0.9.1-macos-arm64.zip) (Mac with Apple silicon, macOS 27 or later). The download contains the application and the plug-ins for Audio Unit and VST3 hosts.
 
 **Support the project:** Dead Hand Sim is free. If you like it, you can make a donation: [paypal.me/IvanVetrohonov](https://paypal.me/IvanVetrohonov). A donation is voluntary. It buys no product and no service.
 
@@ -85,8 +85,8 @@ The application is not notarized. macOS shows a warning at the first start. Do t
 
 ### 3.1 Install the application
 
-1. Download the file `DeadHandSim-0.9.0-macos-arm64.zip`.
-2. Open the file. macOS makes the Dead Hand Sim application from the file.
+1. Download the file `DeadHandSim-0.9.1-macos-arm64.zip`.
+2. Open the file. macOS makes a folder. The folder contains the Dead Hand Sim application, the two plug-ins, and the license.
 3. Move the Dead Hand Sim application to the Applications folder.
 
 ### 3.2 First start
@@ -779,3 +779,72 @@ The application has no MIDI function.
 | Footswitch buttons | 1 to 6 |
 | Display timeout | 30 s |
 | Author | Ivan Vetrohonov |
+
+## 16 Plug-ins
+
+### 16.1 Description
+
+The download contains two plug-ins. Each plug-in is the same preamp as the application. A plug-in operates in a host application (a digital audio workstation).
+
+| File | Format | Hosts |
+|---|---|---|
+| `DeadHand.component` | Audio Unit | Logic Pro, GarageBand, MainStage, and other Audio Unit hosts |
+| `DeadHand.vst3` | VST3 | Hosts that load VST3 plug-ins |
+
+The host shows the plug-in with the name Dead Hand and the manufacturer Ivan Vetrohonov. The plug-in is an effect. Use it on an audio track with a guitar signal.
+
+### 16.2 Install the plug-ins
+
+1. Stop the host application.
+2. In the Finder, select Go > Go to Folder.
+3. For the Audio Unit, type `~/Library/Audio/Plug-Ins/Components` and push Return. Move the file `DeadHand.component` into this folder.
+4. For the VST3 plug-in, type `~/Library/Audio/Plug-Ins/VST3` and push Return. Move the file `DeadHand.vst3` into this folder.
+5. If a folder does not exist, make it.
+
+### 16.3 Remove the macOS quarantine
+
+The plug-ins are not notarized. macOS puts a quarantine mark on downloaded files. A host does not load a plug-in that has this mark.
+
+1. Open the Terminal application.
+2. For the Audio Unit, type this command and push Return:
+
+   `xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/Components/DeadHand.component`
+
+3. For the VST3 plug-in, type this command and push Return:
+
+   `xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/DeadHand.vst3`
+
+4. Start the host application. If the host does not show the plug-in, do a plug-in scan in the host. If necessary, start the computer again.
+
+### 16.4 Differences from the application
+
+- The host supplies the audio. The plug-in has no device selection and no buffer setting. The sample rate and the block size are those of the host.
+- The plug-in window shows the panel and a short strip: Guitar full scale, Calibrate, In trim, Out trim, the meters, the Cabinet IR controls, and the FX buttons.
+- The host saves the full state of the plug-in in the project. The plug-in does not change the presets of the application.
+- A preset that you save from the display of the plug-in stays in that plug-in instance only.
+- The plug-in can read the presets of the application.
+- The input can be mono or stereo. The plug-in adds the two channels of a stereo input together. The output is stereo.
+- You can use more than one instance of the plug-in in a project. Each instance is independent.
+
+### 16.5 Automation
+
+The host can automate these parameters: Gain, Bass, Mid, Treble, Volume, the channel and the variant, FX Loop, the six effect switches, power amplifier saturation, Drive, and Mute.
+
+> **NOTE**
+> The plug-in applies an automation change one time for each audio block. The plug-in makes parameter changes smooth in real time. In an offline bounce, the time of an automation change can be different from the time in the project.
+
+### 16.6 Latency
+
+The plug-in reports its latency to the host. The host uses this value to align the tracks. The latency is 96 samples. With power amplifier saturation ON, the latency is 146 samples. When you set saturation to ON or OFF, the host can stop the audio for a short time.
+
+### 16.7 Input level in a host
+
+The calibration is the same as for the application (refer to section 5). Do not put a plug-in that changes the level before Dead Hand on the same track. If you change the level of the recorded guitar signal, do the calibration again.
+
+### 16.8 If the host does not show the plug-in
+
+| Condition | Procedure |
+|---|---|
+| The plug-in is not in the list of the host | Make sure that the file is in the correct folder (refer to 16.2). Do the procedure in 16.3. Start the host again. |
+| Logic Pro shows that the validation failed | Do the procedure in 16.3. In Logic Pro, open the Plug-in Manager and select Reset & Rescan Selection for Dead Hand. |
+| The computer is an Intel Mac | The plug-ins operate only on a Mac with Apple silicon. |
