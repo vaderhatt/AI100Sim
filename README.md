@@ -1,4 +1,4 @@
-**Download:** [DeadHandSim-0.9.3-macos-arm64.zip](https://github.com/vaderhatt/DeadHandSim/releases/latest/download/DeadHandSim-0.9.3-macos-arm64.zip) (Mac with Apple silicon, macOS 27 or later). The download contains the application and the plug-ins for Audio Unit and VST3 hosts.
+**Download:** [DeadHandSim-0.9.4-macos-arm64.zip](https://github.com/vaderhatt/DeadHandSim/releases/latest/download/DeadHandSim-0.9.4-macos-arm64.zip) (Mac with Apple silicon, macOS 27 or later). The download contains the application and the plug-ins for Audio Unit and VST3 hosts.
 
 **Support the project:** Dead Hand Sim is free. If you like it, you can make a donation: [paypal.me/IvanVetrohonov](https://paypal.me/IvanVetrohonov). A donation is voluntary. It buys no product and no service.
 
@@ -85,7 +85,7 @@ The application is not notarized. macOS shows a warning at the first start. Do t
 
 ### 3.1 Install the application
 
-1. Download the file `DeadHandSim-0.9.3-macos-arm64.zip`.
+1. Download the file `DeadHandSim-0.9.4-macos-arm64.zip`.
 2. Open the file. macOS makes a folder. The folder contains the Dead Hand Sim application, the two plug-ins, and the license.
 3. Move the Dead Hand Sim application to the Applications folder.
 
