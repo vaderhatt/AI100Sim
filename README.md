@@ -1,4 +1,4 @@
-**Download:** [DeadHandSim-0.9.1-macos-arm64.zip](https://github.com/vaderhatt/DeadHandSim/releases/latest/download/DeadHandSim-0.9.1-macos-arm64.zip) (Mac with Apple silicon, macOS 27 or later). The download contains the application and the plug-ins for Audio Unit and VST3 hosts.
+**Download:** [DeadHandSim-0.9.2-macos-arm64.zip](https://github.com/vaderhatt/DeadHandSim/releases/latest/download/DeadHandSim-0.9.2-macos-arm64.zip) (Mac with Apple silicon, macOS 27 or later). The download contains the application and the plug-ins for Audio Unit and VST3 hosts.
 
 **Support the project:** Dead Hand Sim is free. If you like it, you can make a donation: [paypal.me/IvanVetrohonov](https://paypal.me/IvanVetrohonov). A donation is voluntary. It buys no product and no service.
 
@@ -85,7 +85,7 @@ The application is not notarized. macOS shows a warning at the first start. Do t
 
 ### 3.1 Install the application
 
-1. Download the file `DeadHandSim-0.9.1-macos-arm64.zip`.
+1. Download the file `DeadHandSim-0.9.2-macos-arm64.zip`.
 2. Open the file. macOS makes a folder. The folder contains the Dead Hand Sim application, the two plug-ins, and the license.
 3. Move the Dead Hand Sim application to the Applications folder.
 
@@ -214,7 +214,7 @@ Knob sensitivity changes how far you scroll for a full turn of an encoder. On a 
 | Ch | Selects the input channel of the device. |
 | Output | Selects the output device. The default is the system default. |
 | Buffer | Selects the buffer size: 32, 64, 128, 256, or 512 frames. |
-| Oversampling | Selects 2x, 4x, or 8x. The default is 4x. |
+| Oversampling | Selects 1x, 2x, 4x, or 8x. The default is 1x (no oversampling). |
 | Guitar full scale | Selects the full-scale voltage of the input (see section 5). |
 | In trim | Slider for the input level. Range: -24 dB to +24 dB. |
 | Out trim | Slider for the output level. Range: -30 dB to +6 dB. |
@@ -257,9 +257,9 @@ The application sets the audio device to 48 kHz. If the device does not accept 4
 
 A small buffer gives a short delay. A small buffer needs more CPU power. If the sound has dropouts, increase the buffer size.
 
-Oversampling gives better sound quality at a higher CPU load. The value 4x is the default. The value 8x needs about twice the CPU power of 4x.
+Oversampling decreases the unwanted high-frequency components that distortion can make. It increases the CPU load. The value 1x (no oversampling) is the default. Each step (2x, 4x, 8x) needs about twice the CPU power of the step before.
 
-When the engine has too much load, the OUT CLIP lamp comes on. The strip shows the message "Audio engine is overloaded". Decrease the oversampling to 4x or increase the buffer size.
+When the engine has too much load, the OUT CLIP lamp comes on. The strip shows the message "Audio engine is overloaded". Decrease the oversampling or increase the buffer size.
 
 ### 5.3 Set the input level
 
@@ -743,7 +743,7 @@ The application has no MIDI function.
 | The status line shows "Audio is not starting". | Another application uses the device, or the permission is not given. | Close the other application. Select Retry audio. |
 | The ADC CLIP lamp is on. | The input of the audio interface is too high. | Decrease the gain of the audio interface. |
 | The OUT CLIP lamp is on. | The output is at full scale. | Decrease the Out trim or the VOLUME. |
-| The OUT CLIP lamp is on and the sound has dropouts. | The CPU has too much load. | Decrease the oversampling to 4x. Increase the buffer. Close other applications. |
+| The OUT CLIP lamp is on and the sound has dropouts. | The CPU has too much load. | Decrease the oversampling. Increase the buffer. Close other applications. |
 | The sound is too quiet or too loud. | The In trim is not correct. | Do the calibration in section 5.4. |
 | The delay of the sound is too long. | The buffer is too large. | Decrease the buffer size. |
 | The sound has a howl. | Feedback from the monitor speakers. | Decrease the volume. Move the guitar away from the speakers. Use headphones. |
@@ -762,7 +762,7 @@ The application has no MIDI function.
 | Operating system | macOS 27 or later |
 | Sample rate | 48 kHz (the own rate of the device if 48 kHz is not possible) |
 | Buffer sizes | 32, 64, 128, 256, 512 frames |
-| Oversampling | 2x, 4x (default), 8x |
+| Oversampling | 1x (default), 2x, 4x, 8x |
 | Latency | The strip shows an estimate. Saturation adds 1.05 ms at 48 kHz. |
 | Guitar full scale | 0.25, 0.5, 1.0 (default), 1.5, 2.0, 3.0 V peak |
 | In trim | -24 dB to +24 dB, steps of 0.5 dB |
@@ -835,7 +835,7 @@ The host can automate these parameters: Gain, Bass, Mid, Treble, Volume, the cha
 
 ### 16.6 Latency
 
-The plug-in reports its latency to the host. The host uses this value to align the tracks. The latency is 96 samples. With power amplifier saturation ON, the latency is 146 samples. When you set saturation to ON or OFF, the host can stop the audio for a short time.
+The plug-in reports its latency to the host. The host uses this value to align the tracks. The strip shows the value. The latency is larger with oversampling and with power amplifier saturation ON. When you set saturation to ON or OFF, the host can stop the audio for a short time.
 
 ### 16.7 Input level in a host
 
